@@ -12,10 +12,10 @@
       nav_graph: "Domino Graph",
       nav_releases: "Releases (3+1)",
       nav_cta: "Unlock Pro ($49)",
-      hero_title: 'See the Entire Futures Map.<br><span class="grad">No Fog of War.</span>',
-      hero_desc: "Zero dummy data. Every chart, domino simulation, hit-rate audit, and Upbit listing alert on this page runs LIVE from our production server every 5 minutes.",
-      hero_btn_radar: "See Live Altcoin Magnets TOP 8",
-      hero_btn_buy: "Get Production Releases ($49–$169)",
+      hero_title: 'Perpetual Futures Liquidation X-Ray &amp; Cascade Terminal',
+      hero_desc: "Zero dummy data. Every liquidation cluster, BTC→Alt domino simulation, 24H hit-rate audit, and Upbit listing alert updates live every 5 minutes from public Binance & Upbit feeds.",
+      hero_btn_radar: "Live Alt TOP 8",
+      hero_btn_buy: "Download Toolkits ($49–$169)",
       proof1: "Median error vs paid CoinAnk liquidation magnet ($44 on BTC)",
       proof2: "Autonomous 24H Liquidation Magnet Hit-Rate (zero lookahead)",
       proof3: "72H Liquidity Sweep Short across 45 coins × 166 days (0.20% fee)",
@@ -66,10 +66,10 @@
       nav_graph: "도미노 그래프",
       nav_releases: "실물 패키지 (3+1)",
       nav_cta: "Pro 잠금해제 ($49)",
-      hero_title: '선물 시장 전체를 투시하라.<br><span class="grad">안개 없는 청산 엑스레이.</span>',
-      hero_desc: "더미 데이터 0%. 이 페이지의 모든 청산 그래프, 도미노 시뮬레이션, 적중률 채점 로그, 업비트 상장 감지는 실제 서버에서 매 5분 LIVE로 돌아갑니다.",
-      hero_btn_radar: "실시간 알트 청산 쏠림 TOP 8 보기",
-      hero_btn_buy: "검증된 실물 패키지 받기 ($49–$169)",
+      hero_title: '선물 청산 자석 엑스레이 &amp; 연쇄 도미노 터미널',
+      hero_desc: "더미 데이터 0%. 모든 청산 자석 그래프, BTC→알트 도미노 시뮬레이터, 24H 자동 채점 적중률, 업비트 상장 감지가 매 5분 실데이터로 자동 갱신됩니다.",
+      hero_btn_radar: "실시간 알트 TOP 8",
+      hero_btn_buy: "실물 패키지 받기 ($49–$169)",
       proof1: "유료 CoinAnk 청산 자석 대비 오차율 (BTC 기준 $44 차이)",
       proof2: "무인 24H 청산 자석 도달 실측 적중률 (Lookahead 0%)",
       proof3: "72H 유동성 스윕 숏 45종목 × 166일 백테스트 (비용 0.20% 차감)",
@@ -217,12 +217,12 @@
     const barW = Math.max(10, Math.min(22, plotW / Math.max(allBins.length + 4, 18)));
     allBins.forEach((b) => {
       const x = xOf(b.pct) - barW / 2, y = yOf(b.usd_m), h = padT + plotH - y;
-      const fill = b.side === "LONG" ? "#38bdf8" : "#fb7185";
+      const fill = b.side === "LONG" ? "#00d084" : "#f6465d";
       const isPeak = (b.side === "LONG" && item.top_long && b.price === item.top_long.price) ||
                      (b.side === "SHORT" && item.top_short && b.price === item.top_short.price);
-      out += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(h, 2).toFixed(1)}" rx="3" fill="${fill}" opacity="${isPeak ? 0.98 : 0.65}"><title>${b.side} Liq @ $${fmtPx(b.price)} (${b.pct}%) · $${b.usd_m}M</title></rect>`;
+      out += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(h, 2).toFixed(1)}" rx="1" fill="${fill}" opacity="${isPeak ? 0.98 : 0.55}"><title>${b.side} Liq @ $${fmtPx(b.price)} (${b.pct}%) · $${b.usd_m}M</title></rect>`;
       if (isPeak) {
-        out += `<text x="${(x + barW / 2).toFixed(1)}" y="${Math.max(14, y - 6).toFixed(1)}" text-anchor="middle" fill="${b.side === "LONG" ? "#7dd3fc" : "#fda4af"}" font-size="11" font-weight="800">$${fmtPx(b.price)} (${b.pct >= 0 ? "+" : ""}${b.pct}%)</text>`;
+        out += `<text x="${(x + barW / 2).toFixed(1)}" y="${Math.max(14, y - 6).toFixed(1)}" text-anchor="middle" fill="${b.side === "LONG" ? "#00d084" : "#f6465d"}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">$${fmtPx(b.price)} (${b.pct >= 0 ? "+" : ""}${b.pct}%)</text>`;
       }
     });
     const cx = xOf(0);
@@ -304,47 +304,47 @@
     const btcPos = { x: 145, y: 170 };
     const altPositions = [{ x: 560, y: 48 }, { x: 820, y: 82 }, { x: 560, y: 170 }, { x: 820, y: 248 }, { x: 560, y: 292 }];
     let out = `<defs>
-      <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" /></marker>
-      <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185" /></marker>
-      <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" /></marker>
+      <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#475266" /></marker>
+      <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#f6465d" /></marker>
+      <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#00d084" /></marker>
     </defs>`;
     let triggeredAlts = [];
     alts.forEach((a, idx) => {
       const pos = altPositions[idx % altPositions.length];
       const isTrig = (simMode === "down" && a.domino_down) || (simMode === "up" && a.domino_up);
       if (isTrig) triggeredAlts.push(a.base);
-      const stroke = simMode === "down" ? (a.domino_down ? "#fb7185" : "#2b3b5e") : simMode === "up" ? (a.domino_up ? "#34d399" : "#2b3b5e") : "#38bdf8";
-      const sw = Math.max(1.5, Math.abs(a.corr_btc) * 4.2);
+      const stroke = simMode === "down" ? (a.domino_down ? "#f6465d" : "#1e232d") : simMode === "up" ? (a.domino_up ? "#00d084" : "#1e232d") : "#364054";
+      const sw = Math.max(1.2, Math.abs(a.corr_btc) * 3.2);
       const marker = simMode === "down" && a.domino_down ? "url(#arrR)" : (simMode === "up" && a.domino_up ? "url(#arrG)" : "url(#arrC)");
       const mx = (btcPos.x + 85 + pos.x - 85) / 2, my = (btcPos.y + pos.y) / 2;
-      out += `<line x1="${btcPos.x + 82}" y1="${btcPos.y}" x2="${pos.x - 82}" y2="${pos.y}" stroke="${stroke}" stroke-width="${sw.toFixed(1)}" ${isTrig ? 'stroke-dasharray="6 4"' : 'opacity="0.6"'} marker-end="${marker}" />`;
-      out += `<rect x="${mx - 42}" y="${my - 11}" width="84" height="20" rx="6" fill="#090f1d" stroke="${stroke}" stroke-width="1" />`;
-      out += `<text x="${mx}" y="${my + 3}" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="700">r=${a.corr_btc} · β=${a.beta_btc}</text>`;
+      out += `<line x1="${btcPos.x + 82}" y1="${btcPos.y}" x2="${pos.x - 82}" y2="${pos.y}" stroke="${stroke}" stroke-width="${sw.toFixed(1)}" ${isTrig ? 'stroke-dasharray="5 3"' : 'opacity="0.7"'} marker-end="${marker}" />`;
+      out += `<rect x="${mx - 42}" y="${my - 10}" width="84" height="19" rx="2" fill="#060709" stroke="${stroke}" stroke-width="1" />`;
+      out += `<text x="${mx}" y="${my + 3}" text-anchor="middle" fill="#a8b0be" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">r=${a.corr_btc} β=${a.beta_btc}</text>`;
     });
-    const btcStroke = simMode === "down" ? "#fb7185" : (simMode === "up" ? "#34d399" : "#fbbf24");
+    const btcStroke = simMode === "down" ? "#f6465d" : (simMode === "up" ? "#00d084" : "#f0b90b");
     const btcSub = simMode === "down" ? `SWEEP ↓ ${cg.btc_down_trigger.pct}% ($${fmtPx(cg.btc_down_trigger.price)})`
                  : simMode === "up" ? `SWEEP ↑ +${cg.btc_up_trigger.pct}% ($${fmtPx(cg.btc_up_trigger.price)})`
                  : `Mark $${fmtPx(btc.price)} · Whale ${btc.whale_ls}x`;
     out += `<g class="arch-node" data-sym="BTCUSDT" transform="translate(${btcPos.x - 85}, ${btcPos.y - 45})">
-      <rect width="170" height="90" rx="14" style="stroke:${btcStroke};stroke-width:2.5;fill:rgba(15,23,42,0.95)" />
-      <text x="85" y="28" text-anchor="middle" fill="${btcStroke}" font-size="10" font-weight="800">HUB · BTCUSDT</text>
-      <text x="85" y="52" text-anchor="middle" fill="#fff" font-size="16" font-weight="900">$${fmtPx(btc.price)}</text>
-      <text x="85" y="72" text-anchor="middle" fill="#cbd5e1" font-size="10.5">${btcSub}</text>
+      <rect width="170" height="90" rx="3" style="stroke:${btcStroke};stroke-width:1.5;fill:#0c0e12" />
+      <text x="85" y="26" text-anchor="middle" fill="${btcStroke}" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">HUB // BTCUSDT</text>
+      <text x="85" y="51" text-anchor="middle" fill="#f5f7fa" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700">$${fmtPx(btc.price)}</text>
+      <text x="85" y="72" text-anchor="middle" fill="#7c8594" font-family="JetBrains Mono, monospace" font-size="10">${btcSub}</text>
     </g>`;
     alts.forEach((a, idx) => {
       const pos = altPositions[idx % altPositions.length];
       const isTrig = (simMode === "down" && a.domino_down) || (simMode === "up" && a.domino_up);
-      const border = simMode === "down" && a.domino_down ? "#fb7185" : simMode === "up" && a.domino_up ? "#34d399" : "#253659";
-      const bg = isTrig ? (simMode === "down" ? "rgba(251,113,133,0.18)" : "rgba(52,211,153,0.18)") : "#131d33";
+      const border = simMode === "down" && a.domino_down ? "#f6465d" : simMode === "up" && a.domino_up ? "#00d084" : "#1e232d";
+      const bg = isTrig ? (simMode === "down" ? "rgba(246,70,93,0.12)" : "rgba(0,208,132,0.12)") : "#0c0e12";
       const line2 = simMode === "down" ? `Proj ${a.proj_down_pct}% vs Liq ${a.top_long_pct}%`
                   : simMode === "up" ? `Proj +${a.proj_up_pct}% vs Liq +${a.top_short_pct}%`
                   : `↓${a.top_long_pct}% / ↑+${a.top_short_pct}%`;
-      const badge = isTrig ? (lang === "en" ? "DOMINO DETONATED!" : "연쇄 청산 폭발!") : `Whale ${a.whale_ls}x`;
+      const badge = isTrig ? (lang === "en" ? "DOMINO DETONATED" : "연쇄 청산 폭발") : `Whale ${a.whale_ls}x`;
       out += `<g class="arch-node" data-sym="${a.id}" transform="translate(${pos.x - 82}, ${pos.y - 34})">
-        <rect width="164" height="68" rx="12" style="stroke:${border};stroke-width:${isTrig ? 2.5 : 1.5};fill:${bg}" />
-        <text x="82" y="21" text-anchor="middle" fill="#fff" font-size="13" font-weight="800">${a.base} <tspan fill="#94a3b8" font-size="10.5">$${fmtPx(a.price)}</tspan></text>
-        <text x="82" y="39" text-anchor="middle" fill="#cbd5e1" font-size="10">${line2}</text>
-        <text x="82" y="56" text-anchor="middle" fill="${isTrig ? border : "#38bdf8"}" font-size="10" font-weight="800">${badge}</text>
+        <rect width="164" height="68" rx="3" style="stroke:${border};stroke-width:${isTrig ? 1.8 : 1};fill:${bg}" />
+        <text x="82" y="21" text-anchor="middle" fill="#eceef2" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">${a.base} <tspan fill="#7c8594" font-size="10">$${fmtPx(a.price)}</tspan></text>
+        <text x="82" y="39" text-anchor="middle" fill="#a8b0be" font-family="JetBrains Mono, monospace" font-size="9.5">${line2}</text>
+        <text x="82" y="56" text-anchor="middle" fill="${isTrig ? border : "#7c8594"}" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">${badge}</text>
       </g>`;
     });
     svg.innerHTML = out;
