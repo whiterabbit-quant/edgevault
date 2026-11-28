@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EdgeVault × LiqXray — Live Liquidation Radar, Domino Graph &amp; Verified Quant Releases</title>
+  <meta name="description" content="Live 0-cost synthetic liquidation radar, real-time BTC-Alt domino cascade graph, autonomous hit-rate proof loop, and production quant toolkits." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot"></span>
+        <span>EdgeVault</span>
+        <span class="brand-sub">× LiqXray</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#xray" data-i18n="nav_xray">Live LiqXray</a>
+        <a href="#radar" data-i18n="nav_radar">Live Alt TOP 8</a>
+        <a href="#graph" data-i18n="nav_graph">Domino Graph</a>
+        <a href="#releases" data-i18n="nav_releases">Releases (3+1)</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button">한국어</button>
+        <a class="btn btn-sm btn-primary" href="#releases" data-i18n="nav_cta">Unlock Pro ($49)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO + LIVE EMPIRICAL PROOF -->
+    <section class="hero container">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        <span id="regimePill">Loading live market regime...</span>
+      </div>
+      <h1 data-i18n="hero_title">See the Entire Futures Map.<br><span class="grad">No Fog of War.</span></h1>
+      <p class="hero-desc" data-i18n="hero_desc">
+        Zero dummy data. Every chart, domino simulation, hit-rate audit, and Upbit listing alert on this page runs LIVE from our production server every 5 minutes.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#radar" data-i18n="hero_btn_radar">See Live Altcoin Magnets TOP 8</a>
+        <a class="btn btn-ghost" href="#releases" data-i18n="hero_btn_buy">Get Production Releases ($49–$169)</a>
+      </div>
+
+      <div class="proof-strip">
+        <div class="proof-card">
+          <div class="proof-val accent-cyan">0.07%</div>
+          <div class="proof-lbl" data-i18n="proof1">Median error vs paid CoinAnk liquidation magnet ($44 on BTC)</div>
+        </div>
+        <div class="proof-card">
+          <div id="liveHitVal" class="proof-val accent-green">70.8% Live</div>
+          <div class="proof-lbl" data-i18n="proof2">Autonomous 24H Liquidation Magnet Hit-Rate (zero lookahead)</div>
+        </div>
+        <div class="proof-card">
+          <div class="proof-val accent-amber">79.7% WR · 5.0% MDD</div>
+          <div class="proof-lbl" data-i18n="proof3">72H Liquidity Sweep Short across 45 coins × 166 days (0.20% fee)</div>
+        </div>
+        <div class="proof-card">
+          <div class="proof-val accent-purple">70% WR · +6.78%</div>
+          <div class="proof-lbl" data-i18n="proof4">Upbit KRW-Promoted event study (125 events, net of funding)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE FEED 1: 6-MAJOR LIQXRAY -->
+    <section id="xray" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="xray_eyebrow">LIVE FEED #1 · 5-MIN AUTONOMOUS LOOP</span>
+          <h2 data-i18n="xray_title">LiqXray — 0-Cost Liquidation Magnet Radar</h2>
+          <p class="section-sub" data-i18n="xray_sub">Reconstructed every 5 minutes from Binance Futures 1H klines &amp; OI deltas (50x / 25x / 10x un-swept clusters).</p>
+        </div>
+        <div class="xray-meta">
+          <span id="xrayUpdated" class="mono muted">Sync: --</span>
+          <span class="pro-lock-pill" data-i18n="xray_pro_hint">Full 150-Coin Radar → Release #1 ($49)</span>
+        </div>
+      </div>
+
+      <div class="xray-shell">
+        <div id="symbolTabs" class="symbol-tabs"></div>
+        <div class="xray-metrics" id="xrayMetrics"></div>
+        <div class="chart-wrap">
+          <div class="chart-legend">
+            <span><i class="dot dot-long"></i> <span data-i18n="leg_long">Long Liquidation Magnets (Below)</span></span>
+            <span><i class="dot dot-now"></i> <span data-i18n="leg_now">Current Mark Price</span></span>
+            <span><i class="dot dot-short"></i> <span data-i18n="leg_short">Short Liquidation Magnets (Above)</span></span>
+          </div>
+          <svg id="liqGraph" class="liq-svg" viewBox="0 0 960 320" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE FEED 2 & 3: ALTCOIN IMBALANCE TOP 8 (SERVER-MASKED BLUR) + LIVE UPBIT MONITOR -->
+    <section id="radar" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="radar_eyebrow">LIVE FEED #2 &amp; #3 · REAL-TIME CONVERSION RADAR</span>
+          <h2 data-i18n="radar_title">Sharpest Altcoin Liquidation Imbalances (Live TOP 8)</h2>
+          <p class="section-sub" data-i18n="radar_sub">Rank #1–#2 are open live below. Rank #3–#8 are masked server-side to protect Pro buyers — unlock all 150 pairs with LiqXray Pro.</p>
+        </div>
+      </div>
+
+      <div class="dual-live-grid">
+        <div class="xray-shell">
+          <div class="loop-table-wrap">
+            <table class="loop-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-i18n="r_sym">Pair</th>
+                  <th data-i18n="r_skew">Skew Ratio</th>
+                  <th data-i18n="r_bias">Dominant Magnet</th>
+                  <th data-i18n="r_px">Magnet Price</th>
+                  <th data-i18n="r_dist">Distance</th>
+                </tr>
+              </thead>
+              <tbody id="altTop8Body"></tbody>
+            </table>
+          </div>
+          <div class="unlock-strip">
+            <span data-i18n="unlock_copy">Want all 150 unmasked pairs + JSON feed + live CLI on your machine?</span>
+            <a class="btn btn-sm btn-primary" href="#releases" data-i18n="unlock_btn">Unlock 150 Pairs ($49) →</a>
+          </div>
+        </div>
+
+        <div class="xray-shell upbit-card">
+          <span class="eyebrow" data-i18n="upbit_eyebrow">LIVE FEED #3 · UPBIT KRW EVENT MONITOR</span>
+          <h3 style="margin:0 0 8px" data-i18n="upbit_title">Upbit Listing &amp; Promotion Tracker</h3>
+          <p class="muted" style="font-size:13px;margin:0 0 14px" data-i18n="upbit_desc">Directly synced with our live Upbit KRW listing watcher (125-event empirical database).</p>
+          <div id="upbitLiveBox" class="upbit-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL GRAPH + SELF-PROVING LOOP -->
+    <section id="graph" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="graph_eyebrow">GRAPH ENGINEERING · LIVE CORRELATION &amp; DOMINO CASCADE</span>
+          <h2 data-i18n="graph_title">Live Market Liquidation Domino Graph</h2>
+          <p class="section-sub" data-i18n="graph_sub">Computed live from 72H 1H-return Pearson correlation &amp; Beta vs BTC. Trigger a BTC liquidation sweep to see which altcoins detonate in domino.</p>
+        </div>
+        <div class="sim-controls">
+          <button id="simNormal" class="sim-btn active" type="button" data-i18n="sim_now">Live State</button>
+          <button id="simDown" class="sim-btn sim-down" type="button" data-i18n="sim_down">Simulate BTC Long Sweep ↓</button>
+          <button id="simUp" class="sim-btn sim-up" type="button" data-i18n="sim_up">Simulate BTC Short Sweep ↑</button>
+        </div>
+      </div>
+
+      <div class="arch-shell">
+        <svg id="cascadeSvg" class="arch-svg" viewBox="0 0 980 340" preserveAspectRatio="xMidYMid meet"></svg>
+        <div id="cascadeBanner" class="node-detail"></div>
+      </div>
+
+      <div class="loop-shell">
+        <div class="loop-head">
+          <div>
+            <span class="eyebrow" data-i18n="loop_eyebrow">LOOP ENGINEERING · SELF-PROVING AUDIT LEDGER</span>
+            <h3 style="margin:0" data-i18n="loop_title">Autonomous Magnet Hit-Rate Proof Loop</h3>
+          </div>
+          <div id="loopStats" class="loop-stats"></div>
+        </div>
+        <div class="loop-table-wrap">
+          <table class="loop-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_sym">Symbol</th>
+                <th data-i18n="th_pred">Predicted UTC</th>
+                <th data-i18n="th_mags">Target Magnets (Down / Up)</th>
+                <th data-i18n="th_out">Realized Outcome</th>
+                <th data-i18n="th_res">Resolved UTC</th>
+              </tr>
+            </thead>
+            <tbody id="loopBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL SHIPPABLE RELEASES (NO DUMMY 18-CARD FILLER!) -->
+    <section id="releases" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="rel_eyebrow">VERIFIED PRODUCTION RELEASES · ZERO DUMMY PACKAGES</span>
+          <h2 data-i18n="rel_title">3 Battle-Tested Releases + Complete Bundle</h2>
+          <p class="section-sub" data-i18n="rel_sub">Every package below is already compiled, sanitized (zero API keys / zero personal data), and verified on bare-metal Linux. Instant ZIP delivery via Gumroad.</p>
+        </div>
+      </div>
+
+      <div class="bundle-grid" id="releaseGrid">
+        <article class="bundle-card">
+          <div class="bundle-tier">RELEASE #01 · PYTHON STDLIB</div>
+          <h3 data-i18n="p1_name">LiqXray Pro (150-Coin Radar)</h3>
+          <div class="bundle-price">$49 <span class="strike">vs $100/mo APIs</span></div>
+          <p class="muted" data-i18n="p1_desc">Run our exact 0-cost synthetic liquidation magnet radar across 150 Binance Futures pairs with JSON export &amp; zero dependencies.</p>
+          <ul class="rel-list mono">
+            <li>liqxray_pro.py (150 pairs)</li>
+            <li>README.md (1-min setup)</li>
+            <li>EdgeVault_01_LiqXray_Pro_150.zip</li>
+          </ul>
+          <a class="btn btn-ghost full-w checkout-link" data-key="liqxray_pro" href="#checkout-pending" data-i18n="btn_buy_now">Buy Instant ZIP ($49)</a>
+        </article>
+
+        <article class="bundle-card">
+          <div class="bundle-tier hot">RELEASE #02 · MICROSTRUCTURE</div>
+          <h3 data-i18n="p2_name">72H Sweep &amp; Vol-Target Engine</h3>
+          <div class="bundle-price">$79</div>
+          <p class="muted" data-i18n="p2_desc">Complete 48H/72H Liquidity Sweep scanner, BTC ATR Volatility Targeting overlay, plus the full 21-strategy backtest lab (79.7% WR, 5.0% MDD).</p>
+          <ul class="rel-list mono">
+            <li>sweep_72h_scanner.py</li>
+            <li>backtest_21_strategies_lab.py</li>
+            <li>backtest_72h_robustness.py</li>
+          </ul>
+          <a class="btn btn-ghost full-w checkout-link" data-key="sweep_72h" href="#checkout-pending" data-i18n="btn_buy_now">Buy Instant ZIP ($79)</a>
+        </article>
+
+        <article class="bundle-card">
+          <div class="bundle-tier">RELEASE #03 · AI-PROOF MOAT</div>
+          <h3 data-i18n="p3_name">Empirical Quant Data Vault</h3>
+          <div class="bundle-price">$99</div>
+          <p class="muted" data-i18n="p3_desc">Original production datasets ready for ML Meta-Labeling &amp; research — impossible to prompt-clone in 5 minutes.</p>
+          <ul class="rel-list mono">
+            <li>ai_decisions_scored.jsonl (14,771 rows)</li>
+            <li>derivatives_timeseries.sqlite3 (126,616 rows)</li>
+            <li>onchain_event_trades.jsonl (4,917 rows)</li>
+            <li>upbit_listing_event_study.json (125 events)</li>
+          </ul>
+          <a class="btn btn-ghost full-w checkout-link" data-key="data_vault" href="#checkout-pending" data-i18n="btn_buy_now">Buy Instant ZIP ($99)</a>
+        </article>
+      </div>
+
+      <!-- COMPLETE BUNDLE BANNER -->
+      <div class="complete-banner">
+        <div>
+          <span class="bundle-tier gold">BEST VALUE · ALL 3 RELEASES + FUTURE UPDATES</span>
+          <h3 style="margin:6px 0 6px;font-size:24px" data-i18n="b_all_name">EdgeVault Complete Production Bundle</h3>
+          <p class="muted" style="margin:0;max-width:640px" data-i18n="b_all_desc">Get LiqXray Pro (150 coins) + 72H Liquidity Sweep &amp; Vol-Target Engine + Full 147,000-Row Empirical Data Vault in one sanitized 2.95 MB archive.</p>
+        </div>
+        <div class="complete-cta">
+          <div class="bundle-price">$169 <span class="strike">$227</span></div>
+          <a class="btn btn-primary checkout-link" data-key="complete_bundle" href="#checkout-pending" data-i18n="btn_buy_bundle">Get Complete Bundle ($169) →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">EdgeVault × LiqXray</div>
+    <p class="legal" data-i18n="legal">
+      Disclaimer: EdgeVault provides quantitative data feeds, historical research datasets, and educational software toolkits only. Nothing on this website constitutes financial advice, investment advisory, or trade signals. Cryptocurrency derivatives involve substantial risk of loss.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

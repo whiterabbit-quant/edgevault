@@ -1,0 +1,1371 @@
+{
+  "updated_utc": "2026-11-28T04:40:13Z",
+  "regime": {
+    "vol_ratio": 0.75,
+    "vol_scale": 1.0,
+    "regime": "CALM_SPOT_LED",
+    "label_en": "Calm Regime (Spot-Led · Risk 1.0x)",
+    "label_kr": "안정 구간 (현물 주도 · 정상 리스크 1.0배)"
+  },
+  "symbols": [
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "price": 60018.0,
+      "chg_24h_pct": -2.24,
+      "funding_pct": 0.0055,
+      "whale_ls": 2.02,
+      "short_vs_long": 0.93,
+      "top_short": {
+        "price": 63018.9,
+        "pct": 5.0,
+        "usd_m": 378.9
+      },
+      "top_long": {
+        "price": 58517.55,
+        "pct": -2.5,
+        "usd_m": 403.79
+      },
+      "short_bins": [
+        {
+          "price": 61218.36,
+          "pct": 2.0,
+          "usd_m": 105.82
+        },
+        {
+          "price": 62118.63,
+          "pct": 3.5,
+          "usd_m": 160.33
+        },
+        {
+          "price": 62418.72,
+          "pct": 4.0,
+          "usd_m": 344.28
+        },
+        {
+          "price": 62718.81,
+          "pct": 4.5,
+          "usd_m": 184.92
+        },
+        {
+          "price": 63018.9,
+          "pct": 5.0,
+          "usd_m": 378.9
+        },
+        {
+          "price": 63318.99,
+          "pct": 5.5,
+          "usd_m": 97.44
+        },
+        {
+          "price": 63619.08,
+          "pct": 6.0,
+          "usd_m": 112.34
+        },
+        {
+          "price": 63919.17,
+          "pct": 6.5,
+          "usd_m": 319.87
+        },
+        {
+          "price": 64219.26,
+          "pct": 7.0,
+          "usd_m": 127.14
+        },
+        {
+          "price": 64819.44,
+          "pct": 8.0,
+          "usd_m": 137.75
+        },
+        {
+          "price": 65419.62,
+          "pct": 9.0,
+          "usd_m": 160.9
+        },
+        {
+          "price": 65719.71,
+          "pct": 9.5,
+          "usd_m": 206.31
+        },
+        {
+          "price": 66319.89,
+          "pct": 10.5,
+          "usd_m": 117.54
+        },
+        {
+          "price": 66619.98,
+          "pct": 11.0,
+          "usd_m": 247.43
+        }
+      ],
+      "long_bins": [
+        {
+          "price": 53416.02,
+          "pct": -11.0,
+          "usd_m": 140.65
+        },
+        {
+          "price": 54016.2,
+          "pct": -10.0,
+          "usd_m": 156.5
+        },
+        {
+          "price": 54316.29,
+          "pct": -9.5,
+          "usd_m": 210.71
+        },
+        {
+          "price": 54916.47,
+          "pct": -8.5,
+          "usd_m": 293.32
+        },
+        {
+          "price": 55516.65,
+          "pct": -7.5,
+          "usd_m": 151.5
+        },
+        {
+          "price": 55816.74,
+          "pct": -7.0,
+          "usd_m": 139.54
+        },
+        {
+          "price": 56116.83,
+          "pct": -6.5,
+          "usd_m": 172.65
+        },
+        {
+          "price": 56717.01,
+          "pct": -5.5,
+          "usd_m": 156.71
+        },
+        {
+          "price": 57317.19,
+          "pct": -4.5,
+          "usd_m": 154.68
+        },
+        {
+          "price": 57617.28,
+          "pct": -4.0,
+          "usd_m": 343.27
+        },
+        {
+          "price": 57917.37,
+          "pct": -3.5,
+          "usd_m": 186.9
+        },
+        {
+          "price": 58217.46,
+          "pct": -3.0,
+          "usd_m": 222.13
+        },
+        {
+          "price": 58517.55,
+          "pct": -2.5,
+          "usd_m": 403.79
+        },
+        {
+          "price": 58817.64,
+          "pct": -2.0,
+          "usd_m": 132.41
+        }
+      ]
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "price": 1664.11,
+      "chg_24h_pct": -3.89,
+      "funding_pct": 0.0024,
+      "whale_ls": 1.834,
+      "short_vs_long": 1.06,
+      "top_short": {
+        "price": 1763.9566,
+        "pct": 6.0,
+        "usd_m": 260.22
+      },
+      "top_long": {
+        "price": 1605.86615,
+        "pct": -3.5,
+        "usd_m": 273.97
+      },
+      "short_bins": [
+        {
+          "price": 1705.71275,
+          "pct": 2.5,
+          "usd_m": 89.25
+        },
+        {
+          "price": 1730.6744,
+          "pct": 4.0,
+          "usd_m": 90.52
+        },
+        {
+          "price": 1738.99495,
+          "pct": 4.5,
+          "usd_m": 160.65
+        },
+        {
+          "price": 1755.63605,
+          "pct": 5.5,
+          "usd_m": 77.7
+        },
+        {
+          "price": 1763.9566,
+          "pct": 6.0,
+          "usd_m": 260.22
+        },
+        {
+          "price": 1772.27715,
+          "pct": 6.5,
+          "usd_m": 141.3
+        },
+        {
+          "price": 1788.91825,
+          "pct": 7.5,
+          "usd_m": 132.8
+        },
+        {
+          "price": 1797.2388,
+          "pct": 8.0,
+          "usd_m": 243.14
+        },
+        {
+          "price": 1805.55935,
+          "pct": 8.5,
+          "usd_m": 136.53
+        },
+        {
+          "price": 1822.20045,
+          "pct": 9.5,
+          "usd_m": 75.77
+        },
+        {
+          "price": 1830.521,
+          "pct": 10.0,
+          "usd_m": 112.74
+        },
+        {
+          "price": 1847.1621,
+          "pct": 11.0,
+          "usd_m": 84.05
+        },
+        {
+          "price": 1855.48265,
+          "pct": 11.5,
+          "usd_m": 68.03
+        },
+        {
+          "price": 1863.8032,
+          "pct": 12.0,
+          "usd_m": 152.39
+        }
+      ],
+      "long_bins": [
+        {
+          "price": 1489.37845,
+          "pct": -10.5,
+          "usd_m": 151.38
+        },
+        {
+          "price": 1506.01955,
+          "pct": -9.5,
+          "usd_m": 76.96
+        },
+        {
+          "price": 1514.3401,
+          "pct": -9.0,
+          "usd_m": 136.79
+        },
+        {
+          "price": 1539.30175,
+          "pct": -7.5,
+          "usd_m": 211.09
+        },
+        {
+          "price": 1564.2634,
+          "pct": -6.0,
+          "usd_m": 103.24
+        },
+        {
+          "price": 1572.58395,
+          "pct": -5.5,
+          "usd_m": 131.83
+        },
+        {
+          "price": 1580.9045,
+          "pct": -5.0,
+          "usd_m": 151.23
+        },
+        {
+          "price": 1589.22505,
+          "pct": -4.5,
+          "usd_m": 92.59
+        },
+        {
+          "price": 1597.5456,
+          "pct": -4.0,
+          "usd_m": 71.85
+        },
+        {
+          "price": 1605.86615,
+          "pct": -3.5,
+          "usd_m": 273.97
+        },
+        {
+          "price": 1614.1867,
+          "pct": -3.0,
+          "usd_m": 91.01
+        },
+        {
+          "price": 1622.50725,
+          "pct": -2.5,
+          "usd_m": 126.08
+        },
+        {
+          "price": 1630.8278,
+          "pct": -2.0,
+          "usd_m": 113.94
+        },
+        {
+          "price": 1639.14835,
+          "pct": -1.5,
+          "usd_m": 113.85
+        }
+      ]
+    },
+    {
+      "symbol": "SOLUSDT",
+      "base": "SOL",
+      "price": 71.64,
+      "chg_24h_pct": -1.51,
+      "funding_pct": 0.004,
+      "whale_ls": 2.062,
+      "short_vs_long": 0.71,
+      "top_short": {
+        "price": 74.5056,
+        "pct": 4.0,
+        "usd_m": 45.39
+      },
+      "top_long": {
+        "price": 64.8342,
+        "pct": -9.5,
+        "usd_m": 48.79
+      },
+      "short_bins": [
+        {
+          "price": 73.0728,
+          "pct": 2.0,
+          "usd_m": 17.48
+        },
+        {
+          "price": 73.431,
+          "pct": 2.5,
+          "usd_m": 12.14
+        },
+        {
+          "price": 73.7892,
+          "pct": 3.0,
+          "usd_m": 9.0
+        },
+        {
+          "price": 74.1474,
+          "pct": 3.5,
+          "usd_m": 34.71
+        },
+        {
+          "price": 74.5056,
+          "pct": 4.0,
+          "usd_m": 45.39
+        },
+        {
+          "price": 74.8638,
+          "pct": 4.5,
+          "usd_m": 31.93
+        },
+        {
+          "price": 75.5802,
+          "pct": 5.5,
+          "usd_m": 22.95
+        },
+        {
+          "price": 76.2966,
+          "pct": 6.5,
+          "usd_m": 17.41
+        },
+        {
+          "price": 77.7294,
+          "pct": 8.5,
+          "usd_m": 9.11
+        },
+        {
+          "price": 78.0876,
+          "pct": 9.0,
+          "usd_m": 22.77
+        },
+        {
+          "price": 78.4458,
+          "pct": 9.5,
+          "usd_m": 11.46
+        },
+        {
+          "price": 78.804,
+          "pct": 10.0,
+          "usd_m": 14.41
+        },
+        {
+          "price": 79.1622,
+          "pct": 10.5,
+          "usd_m": 14.61
+        },
+        {
+          "price": 79.5204,
+          "pct": 11.0,
+          "usd_m": 13.72
+        }
+      ],
+      "long_bins": [
+        {
+          "price": 64.476,
+          "pct": -10.0,
+          "usd_m": 47.78
+        },
+        {
+          "price": 64.8342,
+          "pct": -9.5,
+          "usd_m": 48.79
+        },
+        {
+          "price": 65.1924,
+          "pct": -9.0,
+          "usd_m": 21.71
+        },
+        {
+          "price": 65.5506,
+          "pct": -8.5,
+          "usd_m": 14.75
+        },
+        {
+          "price": 65.9088,
+          "pct": -8.0,
+          "usd_m": 13.72
+        },
+        {
+          "price": 66.267,
+          "pct": -7.5,
+          "usd_m": 30.02
+        },
+        {
+          "price": 67.6998,
+          "pct": -5.5,
+          "usd_m": 14.17
+        },
+        {
+          "price": 68.058,
+          "pct": -5.0,
+          "usd_m": 13.48
+        },
+        {
+          "price": 68.4162,
+          "pct": -4.5,
+          "usd_m": 30.82
+        },
+        {
+          "price": 68.7744,
+          "pct": -4.0,
+          "usd_m": 30.97
+        },
+        {
+          "price": 69.1326,
+          "pct": -3.5,
+          "usd_m": 30.95
+        },
+        {
+          "price": 69.4908,
+          "pct": -3.0,
+          "usd_m": 30.59
+        },
+        {
+          "price": 69.849,
+          "pct": -2.5,
+          "usd_m": 27.12
+        },
+        {
+          "price": 70.5654,
+          "pct": -1.5,
+          "usd_m": 13.44
+        }
+      ]
+    },
+    {
+      "symbol": "XRPUSDT",
+      "base": "XRP",
+      "price": 0.949,
+      "chg_24h_pct": -1.11,
+      "funding_pct": 0.0044,
+      "whale_ls": 1.78,
+      "short_vs_long": 0.83,
+      "top_short": {
+        "price": 0.98696,
+        "pct": 4.0,
+        "usd_m": 24.07
+      },
+      "top_long": {
+        "price": 0.91104,
+        "pct": -4.0,
+        "usd_m": 24.45
+      },
+      "short_bins": [
+        {
+          "price": 0.963235,
+          "pct": 1.5,
+          "usd_m": 3.73
+        },
+        {
+          "price": 0.96798,
+          "pct": 2.0,
+          "usd_m": 8.39
+        },
+        {
+          "price": 0.982215,
+          "pct": 3.5,
+          "usd_m": 6.72
+        },
+        {
+          "price": 0.98696,
+          "pct": 4.0,
+          "usd_m": 24.07
+        },
+        {
+          "price": 0.991705,
+          "pct": 4.5,
+          "usd_m": 13.25
+        },
+        {
+          "price": 0.99645,
+          "pct": 5.0,
+          "usd_m": 14.99
+        },
+        {
+          "price": 1.001195,
+          "pct": 5.5,
+          "usd_m": 2.43
+        },
+        {
+          "price": 1.00594,
+          "pct": 6.0,
+          "usd_m": 7.86
+        },
+        {
+          "price": 1.01543,
+          "pct": 7.0,
+          "usd_m": 12.38
+        },
+        {
+          "price": 1.03441,
+          "pct": 9.0,
+          "usd_m": 5.43
+        },
+        {
+          "price": 1.039155,
+          "pct": 9.5,
+          "usd_m": 14.67
+        },
+        {
+          "price": 1.0439,
+          "pct": 10.0,
+          "usd_m": 5.65
+        },
+        {
+          "price": 1.048645,
+          "pct": 10.5,
+          "usd_m": 7.53
+        },
+        {
+          "price": 1.05339,
+          "pct": 11.0,
+          "usd_m": 4.28
+        }
+      ],
+      "long_bins": [
+        {
+          "price": 0.8541,
+          "pct": -10.0,
+          "usd_m": 4.83
+        },
+        {
+          "price": 0.858845,
+          "pct": -9.5,
+          "usd_m": 15.27
+        },
+        {
+          "price": 0.86359,
+          "pct": -9.0,
+          "usd_m": 14.47
+        },
+        {
+          "price": 0.868335,
+          "pct": -8.5,
+          "usd_m": 9.29
+        },
+        {
+          "price": 0.87308,
+          "pct": -8.0,
+          "usd_m": 5.1
+        },
+        {
+          "price": 0.88257,
+          "pct": -7.0,
+          "usd_m": 12.42
+        },
+        {
+          "price": 0.887315,
+          "pct": -6.5,
+          "usd_m": 7.14
+        },
+        {
+          "price": 0.89206,
+          "pct": -6.0,
+          "usd_m": 5.3
+        },
+        {
+          "price": 0.906295,
+          "pct": -4.5,
+          "usd_m": 4.09
+        },
+        {
+          "price": 0.91104,
+          "pct": -4.0,
+          "usd_m": 24.45
+        },
+        {
+          "price": 0.915785,
+          "pct": -3.5,
+          "usd_m": 13.04
+        },
+        {
+          "price": 0.92053,
+          "pct": -3.0,
+          "usd_m": 12.72
+        },
+        {
+          "price": 0.925275,
+          "pct": -2.5,
+          "usd_m": 8.69
+        },
+        {
+          "price": 0.93002,
+          "pct": -2.0,
+          "usd_m": 10.38
+        }
+      ]
+    },
+    {
+      "symbol": "BNBUSDT",
+      "base": "BNB",
+      "price": 555.59,
+      "chg_24h_pct": -1.48,
+      "funding_pct": 0.0027,
+      "whale_ls": 1.024,
+      "short_vs_long": 0.88,
+      "top_short": {
+        "price": 575.03565,
+        "pct": 3.5,
+        "usd_m": 16.29
+      },
+      "top_long": {
+        "price": 533.3664,
+        "pct": -4.0,
+        "usd_m": 14.59
+      },
+      "short_bins": [
+        {
+          "price": 563.92385,
+          "pct": 1.5,
+          "usd_m": 4.61
+        },
+        {
+          "price": 569.47975,
+          "pct": 2.5,
+          "usd_m": 5.07
+        },
+        {
+          "price": 572.2577,
+          "pct": 3.0,
+          "usd_m": 6.37
+        },
+        {
+          "price": 575.03565,
+          "pct": 3.5,
+          "usd_m": 16.29
+        },
+        {
+          "price": 577.8136,
+          "pct": 4.0,
+          "usd_m": 9.36
+        },
+        {
+          "price": 580.59155,
+          "pct": 4.5,
+          "usd_m": 4.61
+        },
+        {
+          "price": 583.3695,
+          "pct": 5.0,
+          "usd_m": 3.62
+        },
+        {
+          "price": 586.14745,
+          "pct": 5.5,
+          "usd_m": 2.64
+        },
+        {
+          "price": 588.9254,
+          "pct": 6.0,
+          "usd_m": 6.12
+        },
+        {
+          "price": 591.70335,
+          "pct": 6.5,
+          "usd_m": 4.03
+        },
+        {
+          "price": 602.81515,
+          "pct": 8.5,
+          "usd_m": 2.93
+        },
+        {
+          "price": 605.5931,
+          "pct": 9.0,
+          "usd_m": 7.64
+        },
+        {
+          "price": 608.37105,
+          "pct": 9.5,
+          "usd_m": 8.94
+        },
+        {
+          "price": 611.149,
+          "pct": 10.0,
+          "usd_m": 2.53
+        }
+      ],
+      "long_bins": [
+        {
+          "price": 488.9192,
+          "pct": -12.0,
+          "usd_m": 4.48
+        },
+        {
+          "price": 500.031,
+          "pct": -10.0,
+          "usd_m": 7.72
+        },
+        {
+          "price": 502.80895,
+          "pct": -9.5,
+          "usd_m": 9.89
+        },
+        {
+          "price": 505.5869,
+          "pct": -9.0,
+          "usd_m": 3.13
+        },
+        {
+          "price": 513.92075,
+          "pct": -7.5,
+          "usd_m": 3.07
+        },
+        {
+          "price": 516.6987,
+          "pct": -7.0,
+          "usd_m": 5.3
+        },
+        {
+          "price": 519.47665,
+          "pct": -6.5,
+          "usd_m": 6.72
+        },
+        {
+          "price": 527.8105,
+          "pct": -5.0,
+          "usd_m": 5.37
+        },
+        {
+          "price": 530.58845,
+          "pct": -4.5,
+          "usd_m": 7.76
+        },
+        {
+          "price": 533.3664,
+          "pct": -4.0,
+          "usd_m": 14.59
+        },
+        {
+          "price": 536.14435,
+          "pct": -3.5,
+          "usd_m": 7.87
+        },
+        {
+          "price": 538.9223,
+          "pct": -3.0,
+          "usd_m": 5.37
+        },
+        {
+          "price": 541.70025,
+          "pct": -2.5,
+          "usd_m": 7.75
+        },
+        {
+          "price": 544.4782,
+          "pct": -2.0,
+          "usd_m": 4.61
+        }
+      ]
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "base": "DOGE",
+      "price": 0.05757,
+      "chg_24h_pct": -0.14,
+      "funding_pct": 0.0007,
+      "whale_ls": 1.925,
+      "short_vs_long": 0.6,
+      "top_short": {
+        "price": 0.059873,
+        "pct": 4.0,
+        "usd_m": 9.79
+      },
+      "top_long": {
+        "price": 0.055555,
+        "pct": -3.5,
+        "usd_m": 14.22
+      },
+      "short_bins": [
+        {
+          "price": 0.058721,
+          "pct": 2.0,
+          "usd_m": 4.47
+        },
+        {
+          "price": 0.059009,
+          "pct": 2.5,
+          "usd_m": 2.08
+        },
+        {
+          "price": 0.059297,
+          "pct": 3.0,
+          "usd_m": 3.66
+        },
+        {
+          "price": 0.059585,
+          "pct": 3.5,
+          "usd_m": 6.09
+        },
+        {
+          "price": 0.059873,
+          "pct": 4.0,
+          "usd_m": 9.79
+        },
+        {
+          "price": 0.060161,
+          "pct": 4.5,
+          "usd_m": 2.77
+        },
+        {
+          "price": 0.060449,
+          "pct": 5.0,
+          "usd_m": 3.18
+        },
+        {
+          "price": 0.061024,
+          "pct": 6.0,
+          "usd_m": 1.89
+        },
+        {
+          "price": 0.061312,
+          "pct": 6.5,
+          "usd_m": 1.51
+        },
+        {
+          "price": 0.061888,
+          "pct": 7.5,
+          "usd_m": 4.97
+        },
+        {
+          "price": 0.062176,
+          "pct": 8.0,
+          "usd_m": 4.72
+        },
+        {
+          "price": 0.063039,
+          "pct": 9.5,
+          "usd_m": 5.41
+        },
+        {
+          "price": 0.063327,
+          "pct": 10.0,
+          "usd_m": 2.63
+        },
+        {
+          "price": 0.063615,
+          "pct": 10.5,
+          "usd_m": 1.75
+        }
+      ],
+      "long_bins": [
+        {
+          "price": 0.051237,
+          "pct": -11.0,
+          "usd_m": 9.34
+        },
+        {
+          "price": 0.051525,
+          "pct": -10.5,
+          "usd_m": 4.25
+        },
+        {
+          "price": 0.052101,
+          "pct": -9.5,
+          "usd_m": 6.76
+        },
+        {
+          "price": 0.052389,
+          "pct": -9.0,
+          "usd_m": 6.58
+        },
+        {
+          "price": 0.052964,
+          "pct": -8.0,
+          "usd_m": 3.2
+        },
+        {
+          "price": 0.053828,
+          "pct": -6.5,
+          "usd_m": 2.49
+        },
+        {
+          "price": 0.054116,
+          "pct": -6.0,
+          "usd_m": 3.04
+        },
+        {
+          "price": 0.054404,
+          "pct": -5.5,
+          "usd_m": 8.19
+        },
+        {
+          "price": 0.054692,
+          "pct": -5.0,
+          "usd_m": 8.56
+        },
+        {
+          "price": 0.054979,
+          "pct": -4.5,
+          "usd_m": 2.45
+        },
+        {
+          "price": 0.055267,
+          "pct": -4.0,
+          "usd_m": 4.17
+        },
+        {
+          "price": 0.055555,
+          "pct": -3.5,
+          "usd_m": 14.22
+        },
+        {
+          "price": 0.055843,
+          "pct": -3.0,
+          "usd_m": 5.17
+        },
+        {
+          "price": 0.056706,
+          "pct": -1.5,
+          "usd_m": 4.43
+        }
+      ]
+    }
+  ],
+  "cascade_graph": {
+    "btc_down_trigger": {
+      "price": 58517.55,
+      "pct": -2.5
+    },
+    "btc_up_trigger": {
+      "price": 63018.9,
+      "pct": 5.0
+    },
+    "nodes": [
+      {
+        "id": "BTCUSDT",
+        "base": "BTC",
+        "price": 60018.0,
+        "whale_ls": 2.02,
+        "funding_pct": 0.0055,
+        "corr_btc": 1.0,
+        "beta_btc": 1.0,
+        "top_long_px": 58517.55,
+        "top_long_pct": -2.5,
+        "top_short_px": 63018.9,
+        "top_short_pct": 5.0,
+        "proj_down_pct": -2.5,
+        "proj_up_pct": 5.0,
+        "domino_down": true,
+        "domino_up": true
+      },
+      {
+        "id": "ETHUSDT",
+        "base": "ETH",
+        "price": 1664.11,
+        "whale_ls": 1.834,
+        "funding_pct": 0.0024,
+        "corr_btc": 0.937,
+        "beta_btc": 1.01,
+        "top_long_px": 1605.86615,
+        "top_long_pct": -3.5,
+        "top_short_px": 1763.9566,
+        "top_short_pct": 6.0,
+        "proj_down_pct": -2.52,
+        "proj_up_pct": 5.05,
+        "domino_down": false,
+        "domino_up": false
+      },
+      {
+        "id": "SOLUSDT",
+        "base": "SOL",
+        "price": 71.64,
+        "whale_ls": 2.062,
+        "funding_pct": 0.004,
+        "corr_btc": 0.903,
+        "beta_btc": 0.99,
+        "top_long_px": 64.8342,
+        "top_long_pct": -9.5,
+        "top_short_px": 74.5056,
+        "top_short_pct": 4.0,
+        "proj_down_pct": -2.48,
+        "proj_up_pct": 4.95,
+        "domino_down": false,
+        "domino_up": true
+      },
+      {
+        "id": "XRPUSDT",
+        "base": "XRP",
+        "price": 0.949,
+        "whale_ls": 1.78,
+        "funding_pct": 0.0044,
+        "corr_btc": 0.883,
+        "beta_btc": 0.94,
+        "top_long_px": 0.91104,
+        "top_long_pct": -4.0,
+        "top_short_px": 0.98696,
+        "top_short_pct": 4.0,
+        "proj_down_pct": -2.35,
+        "proj_up_pct": 4.7,
+        "domino_down": false,
+        "domino_up": true
+      },
+      {
+        "id": "BNBUSDT",
+        "base": "BNB",
+        "price": 555.59,
+        "whale_ls": 1.024,
+        "funding_pct": 0.0027,
+        "corr_btc": 0.964,
+        "beta_btc": 0.82,
+        "top_long_px": 533.3664,
+        "top_long_pct": -4.0,
+        "top_short_px": 575.03565,
+        "top_short_pct": 3.5,
+        "proj_down_pct": -2.05,
+        "proj_up_pct": 4.1,
+        "domino_down": false,
+        "domino_up": true
+      },
+      {
+        "id": "DOGEUSDT",
+        "base": "DOGE",
+        "price": 0.05757,
+        "whale_ls": 1.925,
+        "funding_pct": 0.0007,
+        "corr_btc": 0.909,
+        "beta_btc": 1.06,
+        "top_long_px": 0.055555,
+        "top_long_pct": -3.5,
+        "top_short_px": 0.059873,
+        "top_short_pct": 4.0,
+        "proj_down_pct": -2.65,
+        "proj_up_pct": 5.3,
+        "domino_down": false,
+        "domino_up": true
+      }
+    ],
+    "edges": [
+      {
+        "source": "BTCUSDT",
+        "target": "ETHUSDT",
+        "corr": 0.937,
+        "beta": 1.01
+      },
+      {
+        "source": "BTCUSDT",
+        "target": "SOLUSDT",
+        "corr": 0.903,
+        "beta": 0.99
+      },
+      {
+        "source": "BTCUSDT",
+        "target": "XRPUSDT",
+        "corr": 0.883,
+        "beta": 0.94
+      },
+      {
+        "source": "BTCUSDT",
+        "target": "BNBUSDT",
+        "corr": 0.964,
+        "beta": 0.82
+      },
+      {
+        "source": "BTCUSDT",
+        "target": "DOGEUSDT",
+        "corr": 0.909,
+        "beta": 1.06
+      }
+    ]
+  },
+  "loop_proof": {
+    "total_scored": 24,
+    "total_hits": 17,
+    "hit_rate_pct": 70.8,
+    "live_tracking": 12,
+    "recent_events": [
+      {
+        "symbol": "BNBUSDT",
+        "pred_utc": "2026-11-27T03:00:00Z",
+        "entry_px": 562.91,
+        "short_mag": 574.1682,
+        "long_mag": 534.7645,
+        "outcome": "EXPIRED",
+        "hit_px": null,
+        "resolved_utc": "2026-11-28T03:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "pred_utc": "2026-11-27T03:00:00Z",
+        "entry_px": 0.9612,
+        "short_mag": 0.990036,
+        "long_mag": 0.917946,
+        "outcome": "EXPIRED",
+        "hit_px": null,
+        "resolved_utc": "2026-11-28T03:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "pred_utc": "2026-11-27T03:00:00Z",
+        "entry_px": 61392.8,
+        "short_mag": 63234.584,
+        "long_mag": 58323.16,
+        "outcome": "EXPIRED",
+        "hit_px": null,
+        "resolved_utc": "2026-11-28T03:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "pred_utc": "2026-11-26T15:00:00Z",
+        "entry_px": 551.04,
+        "short_mag": 570.3264,
+        "long_mag": 520.7328,
+        "outcome": "EXPIRED",
+        "hit_px": null,
+        "resolved_utc": "2026-11-27T15:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "pred_utc": "2026-11-26T15:00:00Z",
+        "entry_px": 0.9474,
+        "short_mag": 0.990033,
+        "long_mag": 0.918978,
+        "outcome": "EXPIRED",
+        "hit_px": null,
+        "resolved_utc": "2026-11-27T15:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "pred_utc": "2026-11-27T03:00:00Z",
+        "entry_px": 1728.01,
+        "short_mag": 1762.5702,
+        "long_mag": 1641.6095,
+        "outcome": "HIT_LONG_MAGNET",
+        "hit_px": 1641.6095,
+        "resolved_utc": "2026-11-27T15:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "pred_utc": "2026-11-26T15:00:00Z",
+        "entry_px": 1691.92,
+        "short_mag": 1768.0564,
+        "long_mag": 1641.1624,
+        "outcome": "HIT_LONG_MAGNET",
+        "hit_px": 1641.1624,
+        "resolved_utc": "2026-11-27T15:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "pred_utc": "2026-11-26T15:00:00Z",
+        "entry_px": 60600.0,
+        "short_mag": 63024.0,
+        "long_mag": 58479.0,
+        "outcome": "EXPIRED",
+        "hit_px": null,
+        "resolved_utc": "2026-11-27T15:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "pred_utc": "2026-11-27T03:00:00Z",
+        "entry_px": 0.0577,
+        "short_mag": 0.058854,
+        "long_mag": 0.054527,
+        "outcome": "HIT_SHORT_MAGNET",
+        "hit_px": 0.058854,
+        "resolved_utc": "2026-11-27T11:00:00Z",
+        "mode": "OOS_ROLLING"
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "pred_utc": "2026-11-26T15:00:00Z",
+        "entry_px": 0.0566,
+        "short_mag": 0.058864,
+        "long_mag": 0.054619,
+        "outcome": "HIT_SHORT_MAGNET",
+        "hit_px": 0.058864,
+        "resolved_utc": "2026-11-27T11:00:00Z",
+        "mode": "OOS_ROLLING"
+      }
+    ]
+  },
+  "alt_imbalance_top8": [
+    {
+      "rank": 1,
+      "locked": false,
+      "symbol": "CFGUSDT",
+      "price": 0.06724,
+      "ratio": 0.4,
+      "skew": 2.5,
+      "bias": "LONG_MAGNET",
+      "mag_px": 0.064147,
+      "mag_pct": -4.6,
+      "mag_usd_m": 2.92
+    },
+    {
+      "rank": 2,
+      "locked": false,
+      "symbol": "XMRUSDT",
+      "price": 420.93,
+      "ratio": 2.28,
+      "skew": 2.28,
+      "bias": "SHORT_MAGNET",
+      "mag_px": 482.38578,
+      "mag_pct": 14.6,
+      "mag_usd_m": 2.11
+    },
+    {
+      "rank": 3,
+      "locked": true,
+      "symbol": "PRO_ALT_#3",
+      "price": null,
+      "ratio": 0.57,
+      "skew": 1.75,
+      "bias": "LONG_MAGNET",
+      "mag_px": null,
+      "mag_pct": -4.6,
+      "mag_usd_m": 41.74
+    },
+    {
+      "rank": 4,
+      "locked": true,
+      "symbol": "PRO_ALT_#4",
+      "price": null,
+      "ratio": 1.55,
+      "skew": 1.55,
+      "bias": "SHORT_MAGNET",
+      "mag_px": null,
+      "mag_pct": 3.8,
+      "mag_usd_m": 14.49
+    },
+    {
+      "rank": 5,
+      "locked": true,
+      "symbol": "PRO_ALT_#5",
+      "price": null,
+      "ratio": 0.82,
+      "skew": 1.22,
+      "bias": "LONG_MAGNET",
+      "mag_px": null,
+      "mag_pct": -9.4,
+      "mag_usd_m": 1.74
+    },
+    {
+      "rank": 6,
+      "locked": true,
+      "symbol": "PRO_ALT_#6",
+      "price": null,
+      "ratio": 1.17,
+      "skew": 1.17,
+      "bias": "SHORT_MAGNET",
+      "mag_px": null,
+      "mag_pct": 3.8,
+      "mag_usd_m": 68.92
+    },
+    {
+      "rank": 7,
+      "locked": true,
+      "symbol": "PRO_ALT_#7",
+      "price": null,
+      "ratio": 1.17,
+      "skew": 1.17,
+      "bias": "SHORT_MAGNET",
+      "mag_px": null,
+      "mag_pct": 3.8,
+      "mag_usd_m": 6.99
+    },
+    {
+      "rank": 8,
+      "locked": true,
+      "symbol": "PRO_ALT_#8",
+      "price": null,
+      "ratio": 1.15,
+      "skew": 1.15,
+      "bias": "SHORT_MAGNET",
+      "mag_px": null,
+      "mag_pct": 5.0,
+      "mag_usd_m": 4.12
+    }
+  ],
+  "upbit_live": {
+    "generated_at": "2026-11-28T04:07:32Z",
+    "open": [
+      {
+        "market": "KRW-HAEDAL",
+        "sym": "HAEDALUSDT",
+        "entry": 0.02296,
+        "cls": "PROMOTED"
+      }
+    ],
+    "waiting": [],
+    "tracked_events": 3,
+    "promoted_n": 57,
+    "promoted_wr": 70,
+    "promoted_mean_pct": 6.78,
+    "all_n": 125,
+    "all_wr": 70,
+    "all_mean_pct": 4.39
+  }
+}
